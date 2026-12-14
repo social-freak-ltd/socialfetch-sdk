@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.svg -text
+src/generated/** linguist-generated=true

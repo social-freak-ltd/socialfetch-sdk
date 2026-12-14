@@ -1,0 +1,70 @@
+{
+	"data": {
+		"query": "taylor swift",
+		"type": "song",
+		"artists": [],
+		"albums": [],
+		"songs": [
+			{
+				"trackId": "1590368457",
+				"title": "22 (Taylor's Version)",
+				"artistName": "Taylor Swift",
+				"url": "https://music.apple.com/us/album/22-taylors-version/1590368448?i=1590368457",
+				"durationMs": null,
+				"artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/38/9b/15389bf4-8074-06c3-11ee-655b5453af68/21UM1IM25046.rgb.jpg/1200x1200bb.jpg",
+				"explicit": false,
+				"previewUrl": null
+			},
+			{
+				"trackId": "1590368886",
+				"title": "Message In A Bottle (Taylor's Version) [From The Vault]",
+				"artistName": "Taylor Swift",
+				"url": "https://music.apple.com/us/album/message-in-a-bottle-taylors-version-from-the-vault/1590368448?i=1590368886",
+				"durationMs": null,
+				"artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/38/9b/15389bf4-8074-06c3-11ee-655b5453af68/21UM1IM25046.rgb.jpg/1200x1200bb.jpg",
+				"explicit": false,
+				"previewUrl": null
+			},
+			{
+				"trackId": "1590368453",
+				"title": "Red (Taylor's Version)",
+				"artistName": "Taylor Swift",
+				"url": "https://music.apple.com/us/album/red-taylors-version/1590368448?i=1590368453",
+				"durationMs": null,
+				"artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/38/9b/15389bf4-8074-06c3-11ee-655b5453af68/21UM1IM25046.rgb.jpg/1200x1200bb.jpg",
+				"explicit": false,
+				"previewUrl": null
+			},
+			{
+				"trackId": "1590368461",
+				"title": "We Are Never Ever Getting Back Together (Taylor's Version)",
+				"artistName": "Taylor Swift",
+				"url": "https://music.apple.com/us/album/we-are-never-ever-getting-back-together-taylors-version/1590368448?i=1590368461",
+				"durationMs": null,
+				"artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/38/9b/15389bf4-8074-06c3-11ee-655b5453af68/21UM1IM25046.rgb.jpg/1200x1200bb.jpg",
+				"explicit": false,
+				"previewUrl": null
+			},
+			{
+				"trackId": "1590368455",
+				"title": "I Knew You Were Trouble (Taylor's Version)",
+				"artistName": "Taylor Swift",
+				"url": "https://music.apple.com/us/album/i-knew-you-were-trouble-taylors-version/1590368448?i=1590368455",
+				"durationMs": null,
+				"artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/38/9b/15389bf4-8074-06c3-11ee-655b5453af68/21UM1IM25046.rgb.jpg/1200x1200bb.jpg",
+				"explicit": false,
+				"previewUrl": null
+			}
+		],
+		"playlists": [],
+		"stations": [],
+		"musicVideos": [],
+		"radioEpisodes": [],
+		"totalResults": 20
+	},
+	"meta": {
+		"requestId": "req_9957d122-2591-4b59-8dd7-d8d36cdfdae0",
+		"creditsCharged": 1,
+		"version": "v1"
+	}
+}

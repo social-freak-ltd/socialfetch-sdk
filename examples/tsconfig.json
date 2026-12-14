@@ -1,0 +1,10 @@
+{
+	"extends": "../tsconfig.json",
+	"compilerOptions": {
+		"rootDir": "..",
+		"noEmit": true,
+		"paths": { "@socialfetch/sdk": ["../src/index.ts"] }
+	},
+	"include": ["."],
+	"exclude": []
+}

@@ -1,0 +1,239 @@
+{
+	"about": "Recorded webhook signatures, made with throwaway secrets.",
+	"secret": "fixture_current_webhook_secret_at_least_32_characters",
+	"previousSecret": "fixture_previous_webhook_secret_at_least_32_characters",
+	"timestampSeconds": 1700000000,
+	"headers": [
+		{
+			"rawBody": "{\"id\":\"evt_fixture\",\"type\":\"monitor.new_post\",\"data\":{\"text\":\"café ☃\"}}",
+			"rotating": false,
+			"header": "t=1700000000,v1=510e40c55ca9a130ee29b66a9dffe5df1d1c2cae9bea83520808d9782b5e4492",
+			"verifies": {
+				"exact": {
+					"ok": true
+				},
+				"previousSecret": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"upperCaseSignature": {
+					"ok": true
+				},
+				"trailingNonHex": {
+					"ok": true
+				},
+				"otherTimestamp": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"atTolerance": {
+					"ok": true
+				},
+				"pastTolerance": {
+					"ok": false,
+					"reason": "stale_timestamp"
+				},
+				"malformed": {
+					"ok": false,
+					"reason": "malformed_header"
+				},
+				"emptySignature": {
+					"ok": false,
+					"reason": "malformed_header"
+				}
+			}
+		},
+		{
+			"rawBody": "{\"id\":\"evt_fixture\",\"type\":\"monitor.new_post\",\"data\":{\"text\":\"café ☃\"}}",
+			"rotating": true,
+			"header": "t=1700000000,v1=510e40c55ca9a130ee29b66a9dffe5df1d1c2cae9bea83520808d9782b5e4492,v1=7caa7f8228911f5f33736facbaa09485bca4847a8ef347402d3bc6dd4d6141ee",
+			"verifies": {
+				"exact": {
+					"ok": true
+				},
+				"previousSecret": {
+					"ok": true
+				},
+				"upperCaseSignature": {
+					"ok": true
+				},
+				"trailingNonHex": {
+					"ok": true
+				},
+				"otherTimestamp": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"atTolerance": {
+					"ok": true
+				},
+				"pastTolerance": {
+					"ok": false,
+					"reason": "stale_timestamp"
+				},
+				"malformed": {
+					"ok": false,
+					"reason": "malformed_header"
+				},
+				"emptySignature": {
+					"ok": false,
+					"reason": "malformed_header"
+				}
+			}
+		},
+		{
+			"rawBody": " {\"spaces\": true}\n",
+			"rotating": false,
+			"header": "t=1700000000,v1=3351a0902fc154c78e94cdf8000d2763f07c0966ea65780d8bc4d8ca09317be4",
+			"verifies": {
+				"exact": {
+					"ok": true
+				},
+				"previousSecret": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"upperCaseSignature": {
+					"ok": true
+				},
+				"trailingNonHex": {
+					"ok": true
+				},
+				"otherTimestamp": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"atTolerance": {
+					"ok": true
+				},
+				"pastTolerance": {
+					"ok": false,
+					"reason": "stale_timestamp"
+				},
+				"malformed": {
+					"ok": false,
+					"reason": "malformed_header"
+				},
+				"emptySignature": {
+					"ok": false,
+					"reason": "malformed_header"
+				}
+			}
+		},
+		{
+			"rawBody": " {\"spaces\": true}\n",
+			"rotating": true,
+			"header": "t=1700000000,v1=3351a0902fc154c78e94cdf8000d2763f07c0966ea65780d8bc4d8ca09317be4,v1=cbf66deb53dd54adef513727554fcc96b1eac9c467b2f01d379ccdbbda8be240",
+			"verifies": {
+				"exact": {
+					"ok": true
+				},
+				"previousSecret": {
+					"ok": true
+				},
+				"upperCaseSignature": {
+					"ok": true
+				},
+				"trailingNonHex": {
+					"ok": true
+				},
+				"otherTimestamp": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"atTolerance": {
+					"ok": true
+				},
+				"pastTolerance": {
+					"ok": false,
+					"reason": "stale_timestamp"
+				},
+				"malformed": {
+					"ok": false,
+					"reason": "malformed_header"
+				},
+				"emptySignature": {
+					"ok": false,
+					"reason": "malformed_header"
+				}
+			}
+		},
+		{
+			"rawBody": "",
+			"rotating": false,
+			"header": "t=1700000000,v1=7772ce5b7a8e54ac61033ce25cef5ae62b6142c302565623ac459745ae3f1c84",
+			"verifies": {
+				"exact": {
+					"ok": true
+				},
+				"previousSecret": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"upperCaseSignature": {
+					"ok": true
+				},
+				"trailingNonHex": {
+					"ok": true
+				},
+				"otherTimestamp": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"atTolerance": {
+					"ok": true
+				},
+				"pastTolerance": {
+					"ok": false,
+					"reason": "stale_timestamp"
+				},
+				"malformed": {
+					"ok": false,
+					"reason": "malformed_header"
+				},
+				"emptySignature": {
+					"ok": false,
+					"reason": "malformed_header"
+				}
+			}
+		},
+		{
+			"rawBody": "",
+			"rotating": true,
+			"header": "t=1700000000,v1=7772ce5b7a8e54ac61033ce25cef5ae62b6142c302565623ac459745ae3f1c84,v1=5ea623a90c9ac380d99c7db0ac1fe21fc2e83fd24c5d3b682b4bee07c661beb9",
+			"verifies": {
+				"exact": {
+					"ok": true
+				},
+				"previousSecret": {
+					"ok": true
+				},
+				"upperCaseSignature": {
+					"ok": true
+				},
+				"trailingNonHex": {
+					"ok": true
+				},
+				"otherTimestamp": {
+					"ok": false,
+					"reason": "signature_mismatch"
+				},
+				"atTolerance": {
+					"ok": true
+				},
+				"pastTolerance": {
+					"ok": false,
+					"reason": "stale_timestamp"
+				},
+				"malformed": {
+					"ok": false,
+					"reason": "malformed_header"
+				},
+				"emptySignature": {
+					"ok": false,
+					"reason": "malformed_header"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,86 @@
+{
+	"name": "@socialfetch/sdk",
+	"version": "0.41.1",
+	"type": "module",
+	"description": "Official TypeScript SDK for Social Fetch, a social media data API. Public profiles, posts, comments, transcripts and search for TikTok, Instagram, YouTube, X, Reddit, LinkedIn and 51 more platforms as JSON. 100 free credits, then pay as you go from $1.64 per 1,000.",
+	"license": "MIT",
+	"keywords": [
+		"socialfetch",
+		"social-fetch",
+		"social-media-api",
+		"social-media-scraper-api",
+		"social-data-api",
+		"scraper-api",
+		"web-scraping",
+		"api",
+		"sdk",
+		"typescript",
+		"nodejs",
+		"rest",
+		"openapi",
+		"tiktok",
+		"instagram",
+		"youtube",
+		"twitter",
+		"x-twitter",
+		"reddit",
+		"linkedin",
+		"facebook",
+		"threads",
+		"telegram"
+	],
+	"homepage": "https://www.socialfetch.dev/docs/sdk",
+	"bin": {
+		"socialfetch": "./dist/cli.js"
+	},
+	"bugs": {
+		"url": "https://github.com/social-freak-ltd/socialfetch-sdk/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/social-freak-ltd/socialfetch-sdk.git"
+	},
+	"author": "Social Fetch",
+	"publishConfig": {
+		"access": "public"
+	},
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./version": {
+			"types": "./dist/generated/sdk-version.generated.d.ts",
+			"import": "./dist/generated/sdk-version.generated.js"
+		},
+		"./webhooks": {
+			"types": "./dist/webhooks.d.ts",
+			"import": "./dist/webhooks.js"
+		}
+	},
+	"files": [
+		"dist",
+		"src",
+		"!src/**/*.test.ts",
+		"!src/generated/openapi-types.ts",
+		"AGENTS.md"
+	],
+	"scripts": {
+		"build": "tsc",
+		"typecheck": "tsc --noEmit && tsc -p examples",
+		"test": "vitest run",
+		"lint": "biome check .",
+		"format": "biome check --write .",
+		"prepack": "npm run build"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.6",
+		"@types/node": "^25.6.0",
+		"tsx": "^4.23.1",
+		"typescript": "6.0.3",
+		"vitest": "^5.0.5"
+	},
+	"engines": {
+		"node": ">=18"
+	}
+}
