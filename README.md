@@ -1,19 +1,35 @@
-<p align="left">
-  <a href="https://www.socialfetch.dev">
-    <img src="https://raw.githubusercontent.com/social-freak-ltd/socialfetch-sdk/main/social-fetch.svg" alt="Social Fetch" width="240" />
-  </a>
-</p>
+<div align="center">
 
-# Social Fetch TypeScript SDK
+<a href="https://www.socialfetch.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg" />
+    <img src="./assets/wordmark-light.svg" alt="Social Fetch" width="280" />
+  </picture>
+</a>
 
-[![npm version](https://img.shields.io/npm/v/@socialfetch/sdk.svg)](https://www.npmjs.com/package/@socialfetch/sdk)
-[![Node.js](https://img.shields.io/node/v/@socialfetch/sdk.svg)](https://www.npmjs.com/package/@socialfetch/sdk)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![Docs](https://img.shields.io/badge/docs-socialfetch.dev-0ea5e9)](https://www.socialfetch.dev/docs/sdk)
+### The official TypeScript SDK for Social Fetch
 
-The official TypeScript client for [Social Fetch](https://www.socialfetch.dev), one API for public social data on 87 platforms. Get profiles, posts, comments, transcripts, search results and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more as typed JSON.
+Public profiles, posts, comments, transcripts, search and ad libraries from **87 platforms** as typed JSON.<br />
+One API key, one client, **1,114 operations**.
 
-[npm](https://www.npmjs.com/package/@socialfetch/sdk) · [SDK guide](https://www.socialfetch.dev/docs/sdk) · [API reference](https://www.socialfetch.dev/docs/api) · [MCP server](https://www.socialfetch.dev/mcp) · [Pricing](https://www.socialfetch.dev/pricing)
+[![npm](https://img.shields.io/npm/v/@socialfetch/sdk?style=flat-square&label=npm&labelColor=0a0a0a&color=80ef80)](https://www.npmjs.com/package/@socialfetch/sdk)
+[![Platforms](https://img.shields.io/badge/platforms-87-80ef80?style=flat-square&labelColor=0a0a0a)](https://www.socialfetch.dev/platforms)
+[![Operations](https://img.shields.io/badge/operations-1%2C114-80ef80?style=flat-square&labelColor=0a0a0a)](https://www.socialfetch.dev/docs/api)
+[![Types included](https://img.shields.io/badge/types-included-80ef80?style=flat-square&logo=typescript&logoColor=white&labelColor=0a0a0a)](https://www.npmjs.com/package/@socialfetch/sdk)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-80ef80?style=flat-square&labelColor=0a0a0a)](./package.json)
+[![Node.js](https://img.shields.io/node/v/@socialfetch/sdk?style=flat-square&label=node&labelColor=0a0a0a&color=80ef80)](https://www.npmjs.com/package/@socialfetch/sdk)
+[![License: MIT](https://img.shields.io/badge/license-MIT-80ef80?style=flat-square&labelColor=0a0a0a)](./LICENSE)
+
+[**Website**](https://www.socialfetch.dev) · [**SDK guide**](https://www.socialfetch.dev/docs/sdk) · [**API reference**](https://www.socialfetch.dev/docs/api) · [**MCP server**](https://www.socialfetch.dev/mcp) · [**Pricing**](https://www.socialfetch.dev/pricing)
+
+<br />
+
+<a href="https://www.socialfetch.dev">
+  <img src="./assets/hero.png" alt="Social Fetch: a TikTok profile request and its clean JSON response, with logos for 87 platforms" width="100%" />
+</a>
+
+</div>
 
 ## Install
 
@@ -21,11 +37,11 @@ The official TypeScript client for [Social Fetch](https://www.socialfetch.dev), 
 npm install @socialfetch/sdk
 ```
 
-Needs Node.js 18 or later. The package is ESM only, has no runtime dependencies and ships its types.
+Needs Node.js 18 or later. The package is ESM only, has zero runtime dependencies and ships its own types.
 
 ## Quick start
 
-Create an API key at [app.socialfetch.dev](https://app.socialfetch.dev). New accounts get 100 free credits, with no card.
+Create an API key at [app.socialfetch.dev](https://app.socialfetch.dev). New accounts get **100 free credits, with no card**.
 
 ```ts
 import { SocialFetchClient, unwrap } from "@socialfetch/sdk";
@@ -43,6 +59,43 @@ console.log(meta.creditsCharged, meta.requestId);
 ```
 
 Keep the key on your server. Never ship it in a browser or mobile app.
+
+### Try any call in the playground first
+
+Every endpoint in the [Social Fetch playground](https://app.socialfetch.dev) has a **TypeScript SDK** tab with the exact call to copy, so you can send a request, check the response and paste working code.
+
+<p align="center">
+  <img src="./assets/playground-sdk.webp" alt="The Social Fetch playground on Get TikTok profile, with the TypeScript SDK tab showing the client.tiktok.getProfile call" width="100%" />
+</p>
+
+## Platforms
+
+Each platform is a property on the client: `client.tiktok`, `client.instagram`, `client.youtube`, `client.twitter`, `client.linkedin`, `client.reddit`, `client.facebook`, `client.threads`, `client.google`, `client.github`, `client.spotify` and more. Every response comes back in the same `{ data, meta }` envelope.
+
+<p align="center">
+  <img src="./assets/every-platform.png" alt="The same profile lookup on TikTok, Instagram, YouTube and X, each returning live follower counts for 1 credit" width="100%" />
+</p>
+
+A few of the calls you'll reach for most:
+
+| Platform | Calls |
+| --- | --- |
+| TikTok | `getProfile`, `getProfileVideos`, `getVideoTranscript`, `searchVideos` |
+| Instagram | `getProfileV2`, `listProfileMediaV2`, `listMediaCommentsV2`, `getMediaTranscriptV2` |
+| YouTube | `getChannel`, `getChannelVideos`, `getVideo`, `getVideoTranscript`, `search` |
+| X | `getProfile`, `getProfileTweets`, `listProfileFollowers` |
+| LinkedIn | `getProfile`, `getCompany`, `listCompanyPosts`, `searchJobs` |
+| Reddit | `search`, `getSubreddit`, `listSubredditPosts`, `listPostComments` |
+| Facebook | `getPost`, `getPostComments`, `searchAdLibraryAds` |
+
+Every method is in [`src/resources`](./src/resources), and every platform is listed at [socialfetch.dev/platforms](https://www.socialfetch.dev/platforms). Request and response types are exported from the package root:
+
+```ts
+import type {
+	GetInstagramProfileV2Params,
+	InstagramProfileV2Response,
+} from "@socialfetch/sdk";
+```
 
 ## Examples
 
@@ -81,19 +134,6 @@ if (result.ok) {
 
 A successful call doesn't mean the account exists. Read `data.lookupStatus` (`found`, `not_found`, `private` and so on) before you use the data.
 
-## Platforms
-
-Each platform is a property on the client: `client.tiktok`, `client.instagram`, `client.youtube`, `client.twitter`, `client.linkedin`, `client.reddit`, `client.facebook`, `client.threads`, `client.google`, `client.github`, `client.spotify` and more. The methods are in [`src/resources`](./src/resources), and every platform is listed at [socialfetch.dev/platforms](https://www.socialfetch.dev/platforms).
-
-Request and response types are exported from the package root:
-
-```ts
-import type {
-	GetInstagramProfileV2Params,
-	InstagramProfileV2Response,
-} from "@socialfetch/sdk";
-```
-
 ## Options
 
 | Option | Default | What it does |
@@ -131,6 +171,14 @@ claude mcp add --transport http socialfetch https://api.socialfetch.dev/mcp
 
 If a coding agent is writing code with this SDK, point it at [`AGENTS.md`](./AGENTS.md).
 
+## More from Social Fetch
+
+| Project | What it is |
+| --- | --- |
+| [socialfetch-python](https://github.com/social-freak-ltd/socialfetch-python) | The official Python SDK |
+| [adscope](https://github.com/social-freak-ltd/adscope) | Search the Meta, Google, LinkedIn and TikTok ad libraries from your terminal or AI agent. Free, local, MIT |
+| [creatorcheck](https://github.com/social-freak-ltd/creatorcheck) | Check a YouTube, TikTok or Instagram creator's numbers before you pay for a sponsorship. Free, local, MIT |
+
 ## Development
 
 ```bash
@@ -147,8 +195,6 @@ npm run lint
 
 Report bugs and request features in [Issues](https://github.com/social-freak-ltd/socialfetch-sdk/issues), or email [support@socialfetch.dev](mailto:support@socialfetch.dev). Include the `requestId` from the response.
 
-Using Python? See [socialfetch-python](https://github.com/social-freak-ltd/socialfetch-python).
-
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) © Social Fetch
