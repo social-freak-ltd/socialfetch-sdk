@@ -10,12 +10,12 @@
 
 ### The official TypeScript SDK for Social Fetch
 
-Public profiles, posts, comments, transcripts, search and ad libraries from **87 platforms** as typed JSON.<br />
-One API key, one client, **1,114 operations**.
+Public profiles, posts, comments, transcripts, search and ad libraries from **80+ platforms** as typed JSON.<br />
+One API key, one client, **1,100+ operations**.
 
 [![npm](https://img.shields.io/npm/v/@socialfetch/sdk?style=flat-square&label=npm&labelColor=0a0a0a&color=80ef80)](https://www.npmjs.com/package/@socialfetch/sdk)
-[![Platforms](https://img.shields.io/badge/platforms-87-80ef80?style=flat-square&labelColor=0a0a0a)](https://www.socialfetch.dev/platforms)
-[![Operations](https://img.shields.io/badge/operations-1%2C114-80ef80?style=flat-square&labelColor=0a0a0a)](https://www.socialfetch.dev/docs/api)
+[![Platforms](https://img.shields.io/badge/platforms-80%2B-80ef80?style=flat-square&labelColor=0a0a0a)](https://www.socialfetch.dev/platforms)
+[![Operations](https://img.shields.io/badge/operations-1%2C100%2B-80ef80?style=flat-square&labelColor=0a0a0a)](https://www.socialfetch.dev/docs/api)
 [![Types included](https://img.shields.io/badge/types-included-80ef80?style=flat-square&logo=typescript&logoColor=white&labelColor=0a0a0a)](https://www.npmjs.com/package/@socialfetch/sdk)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-80ef80?style=flat-square&labelColor=0a0a0a)](./package.json)
 [![Node.js](https://img.shields.io/node/v/@socialfetch/sdk?style=flat-square&label=node&labelColor=0a0a0a&color=80ef80)](https://www.npmjs.com/package/@socialfetch/sdk)
@@ -26,7 +26,7 @@ One API key, one client, **1,114 operations**.
 <br />
 
 <a href="https://www.socialfetch.dev">
-  <img src="./assets/hero.png" alt="Social Fetch: a TikTok profile request and its clean JSON response, with logos for 87 platforms" width="100%" />
+  <img src="./assets/hero.png" alt="Social Fetch: a TikTok profile request and its clean JSON response, with logos for 80+ platforms" width="100%" />
 </a>
 
 </div>
